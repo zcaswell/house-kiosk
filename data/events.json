@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T08:30:00-05:00",
+  "updatedAt": "2026-11-30T08:30:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -146,18 +146,6 @@
       "notes": "Walk-through holiday light show, 5–10pm nightly; tickets from $25, ages 5 and under free. Includes the decorated Lilly House."
     },
     {
-      "id": "hunger-games-skyline-drive-in-2026-11-20",
-      "title": "The Hunger Games: Sunrise on the Reaping at the Skyline Drive-In",
-      "start": "2026-11-20T18:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Skyline Drive-In",
-      "city": "Shelbyville, IN",
-      "distanceMiles": 0,
-      "category": "sci-fi",
-      "url": "https://www.theskylinedrivein.com/",
-      "notes": "Fri–Sat Nov 20–21 (8pm) and Nov 27–28 (7pm), second feature TBA. $10 adults, $30 a carload."
-    },
-    {
       "id": "childrens-museum-winterfaire-2026",
       "title": "WinterFaire (Children's Museum of Indianapolis)",
       "start": "2026-11-21T10:00:00-05:00",
@@ -230,18 +218,6 @@
       "notes": "Seasonal holiday exhibit with Santa, the Snowfall Express train and performances. Opens Nov 27."
     },
     {
-      "id": "chicago-tardis-2026",
-      "title": "Chicago TARDIS 2026 (Doctor Who convention)",
-      "start": "2026-11-27T10:00:00-06:00",
-      "end": "2026-11-29T17:00:00-06:00",
-      "venue": "Westin Chicago Lombard",
-      "city": "Lombard, IL",
-      "distanceMiles": 215,
-      "category": "sci-fi",
-      "url": "https://www.chicagotardis.com/",
-      "notes": "The Midwest's largest Doctor Who con, Thanksgiving weekend: guests, panels, cosplay contest, gaming."
-    },
-    {
       "id": "athenaeum-christkindlmarkt-2026",
       "title": "Athenaeum Christkindlmarkt",
       "start": "2026-11-27T11:00:00-05:00",
@@ -252,30 +228,6 @@
       "category": "fair",
       "url": "https://athenaeumindy.org/event-guide/christkindlmarkt/",
       "notes": "Free German-style holiday market with vendor huts, live music, raclette and Plätzchen."
-    },
-    {
-      "id": "cirque-twas-the-night-before-indy-2026-11-27",
-      "title": "Cirque du Soleil: 'Twas the Night Before…",
-      "start": "2026-11-27T13:00:00-05:00",
-      "end": "2026-11-29T16:30:00-05:00",
-      "venue": "Murat Theatre at Old National Centre",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "other",
-      "url": "https://indyschild.com/things-to-do-this-weekend-in-indianapolis/",
-      "notes": "Final Indy weekend of Cirque's Christmas show: Fri/Sat 1, 4, 7pm; Sun 3pm. Tickets via Ticketmaster."
-    },
-    {
-      "id": "circle-of-lights-indy-2026-11-27",
-      "title": "Circle of Lights (Monument Circle lighting)",
-      "start": "2026-11-27T17:00:00-05:00",
-      "end": "2026-11-27T20:00:00-05:00",
-      "venue": "Monument Circle",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "other",
-      "url": "https://indyschild.com/things-to-do-this-weekend-in-indianapolis/",
-      "notes": "Free. Santa helps light the Soldiers and Sailors Monument before 7pm; local performers and food trucks."
     },
     {
       "id": "magical-midwinter-louisville-2026",
@@ -302,28 +254,16 @@
       "notes": "Evening holiday light festival, 5:30–9:30pm. Open Nov 27–28; Dec 4–20 (Fri–Sun); Dec 21–23; Dec 26–28."
     },
     {
-      "id": "indy-thanksgiving-card-show-2026-11-28",
-      "title": "INDY Saturday after Thanksgiving Card Show (Pokémon & collectibles)",
-      "start": "2026-11-28T08:30:00-05:00",
-      "end": "2026-11-28T16:30:00-05:00",
-      "venue": "American Legion, 8725 E 38th St",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 28,
-      "category": "convention",
-      "url": "https://tcgshowsnearme.com/events/indy-saturday-after-thanksgiving-card-show-indianapolis-2026-11-28",
-      "notes": "NEW. Free admission and parking, 40+ vendor tables, Pokémon/sports cards and collectibles, giveaways."
-    },
-    {
-      "id": "effing-con-2026",
-      "title": "Effing-Con 2026",
-      "start": "2026-11-28T09:00:00-06:00",
-      "end": "2026-11-28T19:00:00-06:00",
-      "venue": "Thelma Keller Convention Center, 1301 Ave of Mid-America",
-      "city": "Effingham, IL",
-      "distanceMiles": 150,
-      "category": "retro-games",
-      "url": "https://effing-con.com/",
-      "notes": "Video + tabletop game con. Sat Nov 28, 9am–7pm. Only Effingham gaming con."
+      "id": "mounds-nights-of-lights-2026",
+      "title": "Nights of Lights (Mounds State Park)",
+      "start": "2026-11-27T18:00:00-05:00",
+      "end": "2026-12-27T21:00:00-05:00",
+      "venue": "Mounds State Park, 4306 Mounds Rd",
+      "city": "Anderson, IN",
+      "distanceMiles": 45,
+      "category": "park",
+      "url": "https://friendsofmounds.org/nights-of-lights",
+      "notes": "Drive-through decorated campground lights Fri/Sat/Sun 6–9pm; $10 per vehicle."
     },
     {
       "id": "book-will-wight-the-commander-2026-12-01",
@@ -369,6 +309,18 @@
       "category": "book",
       "url": "https://www.dragonsteelbooks.com/pages/upcoming-events",
       "notes": "Release-event stream from Dragonsteel Nexus (Dec 3–5, Salt Lake City), 7pm MST / 9pm Indiana time. Brotherwise will also announce the next Cosmere RPG setting at the con."
+    },
+    {
+      "id": "ray-gunn-landmark-glendale-2026-12-04",
+      "title": "Ray Gunn (Brad Bird retro sci-fi noir, limited theatrical)",
+      "start": "2026-12-04T00:00:00-05:00",
+      "end": "2026-12-06T23:00:00-05:00",
+      "venue": "Landmark Glendale 12",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 35,
+      "category": "sci-fi",
+      "url": "https://www.showtimes.com/movie-times/ray-gunn-200589/indianapolis-in/",
+      "notes": "Animated alt-1939 detective story with aliens (Sam Rockwell, Scarlett Johansson). Limited release; showtimes listed Dec 4–6 — check theater. Streams on Netflix Dec 18."
     },
     {
       "id": "galaxycon-columbus-2026-12",
@@ -430,6 +382,30 @@
       "notes": "NEW. Four nights only: Dec 4, 5, 11 and 12. Drive-thru lighted campground, then lighted forest walk to Santa's Lodge with crafts and food trucks. Times not yet posted."
     },
     {
+      "id": "lieber-winter-lights-2026",
+      "title": "Lieber Winter Lights (Cagles Mill Lake)",
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-13T21:00:00-05:00",
+      "venue": "Lieber State Recreation Area campground",
+      "city": "Cloverdale, IN",
+      "distanceMiles": 70,
+      "category": "park",
+      "url": "https://events.in.gov/event/lieber-winter-lights-lieber-state-recreation-area",
+      "notes": "Drive-through campground light display Dec 4–6 and 11–13, 6–9pm; free (donations welcome), no gate fee."
+    },
+    {
+      "id": "gauntlet-gamemaster-expo-angola-2026-12-05",
+      "title": "Gauntlet Gamemaster Expo (retro video game & TCG vendor show)",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T16:00:00-05:00",
+      "venue": "Angola American Legion Post 31, 1760 W Maumee St",
+      "city": "Angola, IN",
+      "distanceMiles": 170,
+      "category": "retro-games",
+      "url": "https://www.nextcardshow.com/shows/5fb614c0-bd54-473e-93d4-a6065942464a",
+      "notes": "First-ever show; 70+ tables of retro video game and TCG vendors. Free admission."
+    },
+    {
       "id": "mid-america-comic-con-2026-12",
       "title": "Mid America Comic Con",
       "start": "2026-12-05T10:00:00-05:00",
@@ -452,6 +428,18 @@
       "category": "convention",
       "url": "https://www.eventbrite.com/e/pokekon-fest-all-pokemon-show-dayton-ohio-tickets-1994549677778",
       "notes": "All-Pokémon show: TCG, video games, retro items, vendors, artists, voice actress Lee Quick. $20; one child under 11 free per paid adult."
+    },
+    {
+      "id": "ihs-holiday-author-fair-2026-12-05",
+      "title": "Holiday Author Fair (Indiana Historical Society)",
+      "start": "2026-12-05T12:00:00-05:00",
+      "end": "2026-12-05T16:00:00-05:00",
+      "venue": "Eugene and Marilyn Glick Indiana History Center, 450 W Ohio St",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "book",
+      "url": "https://indianahistory.org/events/2026-holiday-author-fair/",
+      "notes": "60+ authors (fiction, kids, history and more) signing; included with general admission."
     },
     {
       "id": "distant-worlds-ff-st-louis-2026-12-05",
@@ -616,6 +604,18 @@
       "notes": "Pokémon, One Piece, MTG, Yu-Gi-Oh!, Lorcana vendors, artist alley, open gaming; guest Ethan Gallardo. GA $20 (kid 11 & under free with paid adult)."
     },
     {
+      "id": "offworld-social-club-westfield-2026-12-13",
+      "title": "Offworld Social Club (indie sci-fi/fantasy author signing)",
+      "start": "2026-12-13T12:00:00-05:00",
+      "end": "2026-12-13T16:00:00-05:00",
+      "venue": "Grand Junction Brewing Company",
+      "city": "Westfield, IN",
+      "distanceMiles": 50,
+      "category": "book",
+      "url": "https://www.parkerlyonsbooks.com/news/offworld-social-club-grand-junction-brewery-12132026",
+      "notes": "Inaugural meetup of independent speculative-fiction authors and readers; signed copies. Free admission."
+    },
+    {
       "id": "crunchyroll-anime-nights-sneak-peek-2026-12-14",
       "title": "Crunchyroll Anime Nights: Sneak Peek (December '26)",
       "start": "2026-12-14T19:00:00-05:00",
@@ -636,6 +636,18 @@
       "category": "book",
       "url": "https://yenpress.com/titles/9798855413489-the-beginning-after-the-end-vol-12-comic",
       "notes": "Confirmed Yen Press comic Vol. 12, Dec 15, 2026 (US). Novel Apotheosis already out May 19. Heads-up: the TBATE webcomic goes on hiatus after Ch. 259 (Oct 29) because Tapas is shutting down. TurtleMe has no return plan yet; Yen Press volumes are unaffected so far."
+    },
+    {
+      "id": "wildfyre-pinball-tournament-2026-12-17",
+      "title": "Pinball Tournament at WildFyre Tap (third Thursday)",
+      "start": "2026-12-17T19:00:00-05:00",
+      "end": "2026-12-17T21:00:00-05:00",
+      "venue": "WildFyre Tap, 1106 Prospect St (Fountain Square)",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 28,
+      "category": "retro-games",
+      "url": "https://www.eventhound.com/p/pinball-tournament/6abb4d1a073057cc9161425b",
+      "notes": "Monthly match-play tournament; sign-up 6pm, play 7pm; all ages; $1 buy-in. Community listing — confirm with venue."
     },
     {
       "id": "avengers-doomsday-2026-12-18",
@@ -682,6 +694,17 @@
       "category": "anime",
       "url": "https://conaltdelete.com/",
       "notes": "AnimeCon.org's winter con: voice actors, cosplay, arcade machines and 20+ consoles. Badges from $30 for the weekend."
+    },
+    {
+      "id": "ray-gunn-netflix-2026-12-18",
+      "title": "Ray Gunn streams on Netflix",
+      "start": "2026-12-18T03:00:00-05:00",
+      "venue": "Netflix",
+      "city": "Online",
+      "distanceMiles": 0,
+      "category": "sci-fi",
+      "url": "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
+      "notes": "Brad Bird's animated retro-futurist noir; streaming after Dec 4 limited theatrical run."
     },
     {
       "id": "north-end-pub-pinball-charity-2026-12-19",
@@ -752,6 +775,17 @@
       "notes": "Sony's third Jumanji video-game adventure, wide release on Christmas Day."
     },
     {
+      "id": "werwulf-2026-12-25",
+      "title": "Werwulf (Robert Eggers)",
+      "start": "2026-12-25T00:00:00-05:00",
+      "venue": "Area theaters",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "fantasy",
+      "url": "https://www.slashfilm.com/2322243/december-2026-movie-release-schedule/",
+      "notes": "Medieval werewolf dark fantasy/horror set in 14th-century England; Christmas Day release."
+    },
+    {
       "id": "book-de-sherman-fractured-tower-3-2027-01-07",
       "title": "The Fractured Tower 3 (D.E. Sherman)",
       "start": "2027-01-07T00:00:00-05:00",
@@ -797,6 +831,17 @@
       "category": "convention",
       "url": "https://pokekonowensboro.com/",
       "notes": "Official site confirms new date Sat Jan 16, 2027 (was soft after Oct 3 postpone)."
+    },
+    {
+      "id": "book-dinniman-dcc-comic-1-2027-01-20",
+      "title": "Dungeon Crawler Carl #1 (Vault Comics ongoing comic) — Matt Dinniman",
+      "start": "2027-01-20T00:00:00-05:00",
+      "venue": "Vault Comics",
+      "city": "Online",
+      "distanceMiles": 0,
+      "category": "book",
+      "url": "https://blog.vaultcomics.com/vault-comics-and-matt-dinniman-announce-dungeon-crawler-carl-ongoing-comic-book-series/",
+      "notes": "Confirmed: 48-page debut collecting Webtoon episodes 1–2, $3.99, in comic shops Jan 20, 2027; monthly after. DCC Book 9 (The Beautiful Place) still has no date."
     },
     {
       "id": "geekway-mini-2027-01",
