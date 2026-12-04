@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:30:00-05:00",
+  "updatedAt": "2026-12-04T08:30:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -266,51 +266,6 @@
       "notes": "Drive-through decorated campground lights Fri/Sat/Sun 6–9pm; $10 per vehicle."
     },
     {
-      "id": "book-will-wight-the-commander-2026-12-01",
-      "title": "The Commander (The Last Horizon, Book 5) — Will Wight",
-      "start": "2026-12-01T00:00:00-05:00",
-      "venue": "Hidden Gnome Publishing / Kindle",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://www.amazon.ca/Commander-Last-Horizon-Book-ebook/dp/B0HMJ1DXMB",
-      "notes": "Kindle preorder (Hidden Gnome) for Tue Dec 1. The Audible audiobook (Travis Baldree) is now listed for Dec 1 too. Series finale of The Last Horizon."
-    },
-    {
-      "id": "book-will-wight-the-commander-audible-2026-12-01",
-      "title": "The Commander (The Last Horizon, Book 5) — Audible audiobook, Will Wight",
-      "start": "2026-12-01T00:00:00-05:00",
-      "venue": "Audible",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://www.audible.com/pd/The-Commander-Audiobook/B0HM9NVGXJ",
-      "notes": "Confirmed on Audible: narrated by Travis Baldree, 12 hr 9 min, release Dec 1, the same day as the Kindle edition. Series finale."
-    },
-    {
-      "id": "book-helen-scheuerer-indypl-virtual-2026-12-03",
-      "title": "IndyPL Virtual Author Talk: Helen Scheuerer (Kiss of the Black Flame)",
-      "start": "2026-12-03T19:00:00-05:00",
-      "end": "2026-12-03T20:00:00-05:00",
-      "venue": "Indianapolis Public Library (virtual)",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://attend.indypl.org/event/17624522",
-      "notes": "Free virtual talk on epic romantasy; registration via IndyPL."
-    },
-    {
-      "id": "book-sanderson-dsnx26-livestream-2026-12-03",
-      "title": "Brandon Sanderson: Dragonsteel Nexus release-event livestream",
-      "start": "2026-12-03T21:00:00-05:00",
-      "venue": "YouTube livestream (Dragonsteel)",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://www.dragonsteelbooks.com/pages/upcoming-events",
-      "notes": "Release-event stream from Dragonsteel Nexus (Dec 3–5, Salt Lake City), 7pm MST / 9pm Indiana time. Brotherwise will also announce the next Cosmere RPG setting at the con."
-    },
-    {
       "id": "ray-gunn-landmark-glendale-2026-12-04",
       "title": "Ray Gunn (Brad Bird retro sci-fi noir, limited theatrical)",
       "start": "2026-12-04T00:00:00-05:00",
@@ -382,6 +337,18 @@
       "notes": "NEW. Four nights only: Dec 4, 5, 11 and 12. Drive-thru lighted campground, then lighted forest walk to Santa's Lodge with crafts and food trucks. Times not yet posted."
     },
     {
+      "id": "light-in-the-forest-cincy-nature-2026",
+      "title": "Light in the Forest (Cincinnati Nature Center, Rowe Woods)",
+      "start": "2026-12-04T17:30:00-05:00",
+      "end": "2026-12-29T21:00:00-05:00",
+      "venue": "Cincinnati Nature Center Rowe Woods, 4949 Tealtown Rd",
+      "city": "Milford, OH",
+      "distanceMiles": 100,
+      "category": "park",
+      "url": "https://www.cincynature.org/light-in-the-forest",
+      "notes": "1-mile illuminated woodland trail on select dates; opening weekend Dec 4–6 with nightly 6pm tree lighting. Timed tickets required (adults $20 nonmember). 21+ Glow Wild night Jan 2."
+    },
+    {
       "id": "lieber-winter-lights-2026",
       "title": "Lieber Winter Lights (Cagles Mill Lake)",
       "start": "2026-12-04T18:00:00-05:00",
@@ -392,6 +359,18 @@
       "category": "park",
       "url": "https://events.in.gov/event/lieber-winter-lights-lieber-state-recreation-area",
       "notes": "Drive-through campground light display Dec 4–6 and 11–13, 6–9pm; free (donations welcome), no gate fee."
+    },
+    {
+      "id": "iso-yuletide-celebration-2026",
+      "title": "AES Indiana Yuletide Celebration (ISO, 40th anniversary)",
+      "start": "2026-12-04T19:30:00-05:00",
+      "end": "2026-12-23T22:00:00-05:00",
+      "venue": "Hilbert Circle Theatre",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "concert",
+      "url": "https://www.axios.com/local/indianapolis/2026/12/04/your-weekend-plans-yuletide-celebration-krampusnacht-and-more",
+      "notes": "Indianapolis Symphony holiday spectacular with Jack Everly; runs through Dec 23. Opening weekend Fri 7:30pm, Sat 2 & 7pm, Sun 2 & 6:30pm. Tickets from $46."
     },
     {
       "id": "gauntlet-gamemaster-expo-angola-2026-12-05",
@@ -440,6 +419,30 @@
       "category": "book",
       "url": "https://indianahistory.org/events/2026-holiday-author-fair/",
       "notes": "60+ authors (fiction, kids, history and more) signing; included with general admission."
+    },
+    {
+      "id": "athenaeum-krampusnacht-2026-12-05",
+      "title": "Krampusnacht at the Athenaeum Christkindlmarkt",
+      "start": "2026-12-05T15:00:00-05:00",
+      "end": "2026-12-05T20:00:00-05:00",
+      "venue": "Athenaeum Rathskeller Biergarten, 401 E. Michigan St",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "fantasy",
+      "url": "https://athenaeumindy.org/our-event/krampusnacht-26/",
+      "notes": "Free. Family-friendly 3–6pm (NoExit's 'The Probably True Tale of Krampus'); full scarier Krampus parade/experience 6–8pm."
+    },
+    {
+      "id": "light-up-louisville-2026-12-05",
+      "title": "Light Up Louisville",
+      "start": "2026-12-05T15:00:00-05:00",
+      "end": "2026-12-05T21:00:00-05:00",
+      "venue": "Jefferson Square Park",
+      "city": "Louisville, KY",
+      "distanceMiles": 85,
+      "category": "fair",
+      "url": "https://louisvilleky.gov/government/city-events/light-louisville",
+      "notes": "Free city holiday kickoff: video-mapping show on Metro Hall, Mistletoe Market, Lots of Lights Parade 6pm, Santa, finale show."
     },
     {
       "id": "distant-worlds-ff-st-louis-2026-12-05",
@@ -510,6 +513,17 @@
       "category": "sci-fi",
       "url": "https://www.butlerartspresents.org/performances/the-mandalorian-and-grogu/",
       "notes": "Free, no tickets needed. Doors 6pm with Star Wars character meet-and-greets, airbrush tattoos and balloon twisting."
+    },
+    {
+      "id": "blueshift-big-band-video-game-night-2026-12-09",
+      "title": "Blueshift Big Band: Video Game Night (big-band retro VGM)",
+      "start": "2026-12-09T19:00:00-06:00",
+      "venue": "Robert's Westside, 7321 Madison St",
+      "city": "Forest Park, IL",
+      "distanceMiles": 200,
+      "category": "concert",
+      "url": "https://www.robertswestside.com/shows/the-blueshift-big-band-robert-s-westside-video-game-night-december-09-2026-779453/",
+      "notes": "Chicago's retro video-game-music big band (Joystick Jazz on iam8bit). Doors 6:30pm; $10–15; 21+ or under 21 with guardian."
     },
     {
       "id": "project-hail-mary-rerelease-2026-12-11",
@@ -786,6 +800,17 @@
       "notes": "Medieval werewolf dark fantasy/horror set in 14th-century England; Christmas Day release."
     },
     {
+      "id": "cryptmas-con-newport-2026-12-26",
+      "title": "Cryptmas Con 2026 (dungeon synth + tabletop RPG games)",
+      "start": "2026-12-26T15:00:00-05:00",
+      "venue": "The Southgate House Revival, 111 E. 6th St",
+      "city": "Newport, KY",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://conington.org/",
+      "notes": "Doors 2pm, starts 3pm. Dungeon synth music, dice and hot chocolate; CONington runs two games. All ages, ticketed."
+    },
+    {
       "id": "book-de-sherman-fractured-tower-3-2027-01-07",
       "title": "The Fractured Tower 3 (D.E. Sherman)",
       "start": "2027-01-07T00:00:00-05:00",
@@ -818,7 +843,7 @@
       "distanceMiles": 30,
       "category": "anime",
       "url": "https://www.fathomentertainment.com/news/puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-premiering-exclusively-in-theatres-from-fathom-entertainment-january-16-19/",
-      "notes": "Sub and dub, 4 days only. Tickets on sale Dec 11."
+      "notes": "Sub and dub, 4 days only. Tickets on sale Dec 11. Tickets go on sale online Fri Dec 11 2026 (Fathom)."
     },
     {
       "id": "pokekon-owensboro-2027-01-16",
@@ -1587,6 +1612,18 @@
       "category": "convention",
       "url": "https://www.cincyexpos.com/see-you-in-2027-1",
       "notes": "Oct 1–3 2027, just past the Sep 2027 window. Confirmed on cincyexpos.com and Capture ticketing; hours TBD."
+    },
+    {
+      "id": "conington-2027",
+      "title": "CONington 2027 (indie tabletop gaming convention)",
+      "start": "2027-10-08T00:00:00-04:00",
+      "end": "2027-10-10T23:59:00-04:00",
+      "venue": "Historic downtown Covington",
+      "city": "Covington, KY",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://conington.org/",
+      "notes": "Kickstarter-funded indie TTRPG con; 'Quest through the Cov' downtown RPG scavenger adventure for badge holders."
     },
     {
       "id": "pinball-expo-2027",
