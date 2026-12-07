@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:30:00-05:00",
+  "updatedAt": "2026-12-07T08:30:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -266,65 +266,6 @@
       "notes": "Drive-through decorated campground lights Fri/Sat/Sun 6–9pm; $10 per vehicle."
     },
     {
-      "id": "ray-gunn-landmark-glendale-2026-12-04",
-      "title": "Ray Gunn (Brad Bird retro sci-fi noir, limited theatrical)",
-      "start": "2026-12-04T00:00:00-05:00",
-      "end": "2026-12-06T23:00:00-05:00",
-      "venue": "Landmark Glendale 12",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 35,
-      "category": "sci-fi",
-      "url": "https://www.showtimes.com/movie-times/ray-gunn-200589/indianapolis-in/",
-      "notes": "Animated alt-1939 detective story with aliens (Sam Rockwell, Scarlett Johansson). Limited release; showtimes listed Dec 4–6 — check theater. Streams on Netflix Dec 18."
-    },
-    {
-      "id": "galaxycon-columbus-2026-12",
-      "title": "GalaxyCon Columbus",
-      "start": "2026-12-04T10:00:00-05:00",
-      "end": "2026-12-06T18:00:00-05:00",
-      "venue": "Greater Columbus Convention Center",
-      "city": "Columbus, OH",
-      "distanceMiles": 175,
-      "category": "convention",
-      "url": "https://galaxycon.com/pages/galaxycon-columbus"
-    },
-    {
-      "id": "pincinnati-2026",
-      "title": "Pincinnati 2026",
-      "start": "2026-12-04T14:00:00-05:00",
-      "end": "2026-12-06T14:00:00-05:00",
-      "venue": "Holiday Inn and Suites Cincinnati Eastgate",
-      "city": "Cincinnati, OH",
-      "distanceMiles": 95,
-      "category": "retro-games",
-      "url": "https://pincinnati.com/",
-      "notes": "120+ free-play pinball machines. Fri 2pm–midnight, Sat 10am–midnight, Sun 10am–2pm."
-    },
-    {
-      "id": "shelbyville-mistletoe-market-parade-2026-12-04",
-      "title": "Mistletoe Market & Holiday Parade (Shelbyville)",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-04T21:00:00-05:00",
-      "venue": "Downtown Shelbyville / Public Square",
-      "city": "Shelbyville, IN",
-      "distanceMiles": 0,
-      "category": "fair",
-      "url": "https://www.shelbyville.in.gov/353/Mistletoe-Market-and-Holiday-Parade",
-      "notes": "Vendor market 5–8pm, carriage rides, free hot chocolate, parade at 7pm, then the tree lighting with Santa."
-    },
-    {
-      "id": "spring-mill-holiday-in-the-village-2026",
-      "title": "Holiday in the Village (Spring Mill State Park Pioneer Village)",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-05T21:00:00-05:00",
-      "venue": "Spring Mill State Park Pioneer Village",
-      "city": "Mitchell, IN",
-      "distanceMiles": 95,
-      "category": "park",
-      "url": "https://events.in.gov/event/holiday-in-the-village",
-      "notes": "NEW. Fri–Sat 5–9pm. Candlelit pioneer village, holiday cooking, music in the grist mill from 5:30, visits with Santa."
-    },
-    {
       "id": "versailles-santas-lighted-forest-2026",
       "title": "Santa's Lighted Forest (drive-thru lights, Versailles State Park)",
       "start": "2026-12-04T17:00:00-05:00",
@@ -371,114 +312,6 @@
       "category": "concert",
       "url": "https://www.axios.com/local/indianapolis/2026/12/04/your-weekend-plans-yuletide-celebration-krampusnacht-and-more",
       "notes": "Indianapolis Symphony holiday spectacular with Jack Everly; runs through Dec 23. Opening weekend Fri 7:30pm, Sat 2 & 7pm, Sun 2 & 6:30pm. Tickets from $46."
-    },
-    {
-      "id": "gauntlet-gamemaster-expo-angola-2026-12-05",
-      "title": "Gauntlet Gamemaster Expo (retro video game & TCG vendor show)",
-      "start": "2026-12-05T10:00:00-05:00",
-      "end": "2026-12-05T16:00:00-05:00",
-      "venue": "Angola American Legion Post 31, 1760 W Maumee St",
-      "city": "Angola, IN",
-      "distanceMiles": 170,
-      "category": "retro-games",
-      "url": "https://www.nextcardshow.com/shows/5fb614c0-bd54-473e-93d4-a6065942464a",
-      "notes": "First-ever show; 70+ tables of retro video game and TCG vendors. Free admission."
-    },
-    {
-      "id": "mid-america-comic-con-2026-12",
-      "title": "Mid America Comic Con",
-      "start": "2026-12-05T10:00:00-05:00",
-      "end": "2026-12-06T17:00:00-05:00",
-      "venue": "Kentucky Exposition Center",
-      "city": "Louisville, KY",
-      "distanceMiles": 95,
-      "category": "convention",
-      "url": "https://midamericacomiccon.com/schedule",
-      "notes": "Two days of celebrity panels, artist alley and a cosplay showcase. Hours are approximate."
-    },
-    {
-      "id": "pokekon-dayton-2026-12-05",
-      "title": "PokeKon Fest Dayton (Beavercreek)",
-      "start": "2026-12-05T10:00:00-05:00",
-      "end": "2026-12-05T17:00:00-05:00",
-      "venue": "Hilton Garden Inn Dayton Beavercreek, 3520 Pentagon Blvd",
-      "city": "Beavercreek, OH",
-      "distanceMiles": 115,
-      "category": "convention",
-      "url": "https://www.eventbrite.com/e/pokekon-fest-all-pokemon-show-dayton-ohio-tickets-1994549677778",
-      "notes": "All-Pokémon show: TCG, video games, retro items, vendors, artists, voice actress Lee Quick. $20; one child under 11 free per paid adult."
-    },
-    {
-      "id": "ihs-holiday-author-fair-2026-12-05",
-      "title": "Holiday Author Fair (Indiana Historical Society)",
-      "start": "2026-12-05T12:00:00-05:00",
-      "end": "2026-12-05T16:00:00-05:00",
-      "venue": "Eugene and Marilyn Glick Indiana History Center, 450 W Ohio St",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "book",
-      "url": "https://indianahistory.org/events/2026-holiday-author-fair/",
-      "notes": "60+ authors (fiction, kids, history and more) signing; included with general admission."
-    },
-    {
-      "id": "athenaeum-krampusnacht-2026-12-05",
-      "title": "Krampusnacht at the Athenaeum Christkindlmarkt",
-      "start": "2026-12-05T15:00:00-05:00",
-      "end": "2026-12-05T20:00:00-05:00",
-      "venue": "Athenaeum Rathskeller Biergarten, 401 E. Michigan St",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "fantasy",
-      "url": "https://athenaeumindy.org/our-event/krampusnacht-26/",
-      "notes": "Free. Family-friendly 3–6pm (NoExit's 'The Probably True Tale of Krampus'); full scarier Krampus parade/experience 6–8pm."
-    },
-    {
-      "id": "light-up-louisville-2026-12-05",
-      "title": "Light Up Louisville",
-      "start": "2026-12-05T15:00:00-05:00",
-      "end": "2026-12-05T21:00:00-05:00",
-      "venue": "Jefferson Square Park",
-      "city": "Louisville, KY",
-      "distanceMiles": 85,
-      "category": "fair",
-      "url": "https://louisvilleky.gov/government/city-events/light-louisville",
-      "notes": "Free city holiday kickoff: video-mapping show on Metro Hall, Mistletoe Market, Lots of Lights Parade 6pm, Santa, finale show."
-    },
-    {
-      "id": "distant-worlds-ff-st-louis-2026-12-05",
-      "title": "Distant Worlds: music from FINAL FANTASY",
-      "start": "2026-12-05T20:00:00-06:00",
-      "end": "2026-12-05T22:30:00-06:00",
-      "venue": "The Fabulous Fox Theatre, 527 N Grand Blvd",
-      "city": "St. Louis, MO",
-      "distanceMiles": 265,
-      "category": "concert",
-      "url": "https://www.ffdistantworlds.com/concert/st-louis-2026",
-      "notes": "Arnie Roth conducts FFXIV/XVI music with vocalist Amanda Achen, plus a Final Fantasy X 25th-anniversary set (Zanarkand, Hymn of the Fayth)."
-    },
-    {
-      "id": "knights-hall-comic-toy-show-2026-12-06",
-      "title": "Knight's Hall Comic and Toy Show",
-      "start": "2026-12-06T10:00:00-05:00",
-      "end": "2026-12-06T16:00:00-05:00",
-      "venue": "Knights of Columbus, 2100 E 71st St",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 38,
-      "category": "convention",
-      "url": "https://happeningnext.com/event/knight%E2%80%99s-hall-comic-and-toy-show-eid3a0e2wjkpa",
-      "notes": "NEW. Buy/sell/trade comics and toys. $3 at the door, kids under 12 free. Listed on a third-party events site."
-    },
-    {
-      "id": "broad-ripple-lights-up-2026-12-06",
-      "title": "Broad Ripple Lights Up Festival & Parade",
-      "start": "2026-12-06T15:00:00-05:00",
-      "end": "2026-12-06T18:30:00-05:00",
-      "venue": "Broad Ripple Village",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 35,
-      "category": "fair",
-      "url": "https://www.broadrippleindy.org/broad-ripple-lights-up/",
-      "notes": "Free: parade, Santa, live entertainment, new holiday market and tree lighting."
     },
     {
       "id": "greenwood-lighted-trail-2026",
@@ -584,14 +417,14 @@
     },
     {
       "id": "glotaku-monsterz-indy-2026-12-12",
-      "title": "Glotaku cosplay rave (December edition)",
+      "title": "Glotaku Presents: Neko Night (cosplay rave)",
       "start": "2026-12-12T22:00:00-05:00",
       "venue": "Monsterz Inc., 7 Johnson Ave",
       "city": "Indianapolis, IN",
       "distanceMiles": 27,
       "category": "anime",
-      "url": "https://ma.to/event/glotaku-2026-12-12-monsterz-inc-indianapolis",
-      "notes": "NEW. Anime/video game cosplay party with DJs, vendors and games. Theme TBA. Prior Glotaku nights were 21+ starting 10pm."
+      "url": "https://app.discotech.me/events/38327192-glotaku-presents-neko-night-at-monsterz-inc",
+      "notes": "Final Glotaku of 2026, cat/neko theme: anime cosplay dance night, 10pm–3am, 21+."
     },
     {
       "id": "collectors-palooza-indy-2026-12-13",
@@ -834,6 +667,30 @@
       "notes": "Illinois' biggest winter anime con: 1,000+ fans, 50+ events, dealers, artists, viewing rooms."
     },
     {
+      "id": "action-packed-expo-columbus-2027-01",
+      "title": "Action Packed Expo: Winter Wonder Slam",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-10T16:00:00-05:00",
+      "venue": "Greater Columbus Convention Center",
+      "city": "Columbus, OH",
+      "distanceMiles": 165,
+      "category": "convention",
+      "url": "https://www.actionpackedexpo.com/columbus-oh",
+      "notes": "Toy, trading card and collectibles show with pro-wrestling guests."
+    },
+    {
+      "id": "adamcon-2027",
+      "title": "AdamCon 2027 (tabletop & video game con)",
+      "start": "2027-01-15T18:00:00-05:00",
+      "end": "2027-01-18T18:00:00-05:00",
+      "venue": "Woodlawn Community Center",
+      "city": "Cincinnati, OH",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://www.theadamcon.com/event-details",
+      "notes": "RPGs, board games, CCGs, miniatures and video games; runs Fri 6pm through Mon 6pm."
+    },
+    {
       "id": "madoka-walpurgisnacht-rising-2027-01-16",
       "title": "Madoka Magica the Movie: Walpurgisnacht Rising",
       "start": "2027-01-16T00:00:00-05:00",
@@ -844,6 +701,18 @@
       "category": "anime",
       "url": "https://www.fathomentertainment.com/news/puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-premiering-exclusively-in-theatres-from-fathom-entertainment-january-16-19/",
       "notes": "Sub and dub, 4 days only. Tickets on sale Dec 11. Tickets go on sale online Fri Dec 11 2026 (Fathom)."
+    },
+    {
+      "id": "brick-convention-louisville-2027",
+      "title": "Brick Convention Louisville (LEGO fan expo)",
+      "start": "2027-01-16T10:00:00-05:00",
+      "end": "2027-01-17T18:00:00-05:00",
+      "venue": "Kentucky International Convention Center",
+      "city": "Louisville, KY",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://www.brickconvention.com/louisville.html",
+      "notes": "LEGO displays and building activities; timed 3-hour sessions."
     },
     {
       "id": "pokekon-owensboro-2027-01-16",
@@ -891,6 +760,18 @@
       "category": "convention",
       "url": "https://www.eventbrite.com/e/tcg-kon-mega-card-convention-frankfort-kentucky-tickets-1988042720293",
       "notes": "One-day trading-card show (Our Cons, the PokeKon organizer). Sat 10am–5pm."
+    },
+    {
+      "id": "gamers-empowering-gamers-2027",
+      "title": "Gamers Empowering Gamers (GEG) 2027",
+      "start": "2027-01-23T10:00:00-05:00",
+      "end": "2027-01-24T18:00:00-05:00",
+      "venue": "The Llama Barn, Hamilton County Fairgrounds",
+      "city": "Noblesville, IN",
+      "distanceMiles": 45,
+      "category": "retro-games",
+      "url": "https://www.rxgaming.org/geg",
+      "notes": "Free charity gaming weekend (Rx Gaming): retro console freeplay, pinball & arcade, Killer Queen, PC LAN, board games, MTG, D&D one-shots. Hours approximate."
     },
     {
       "id": "pokekon-hebron-2027-01-24",
