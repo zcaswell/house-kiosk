@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:30:00-05:00",
+  "updatedAt": "2026-12-11T08:30:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -97,17 +97,6 @@
       "category": "museum",
       "url": "https://cincinnatizoo.org/events/festival-of-lights/",
       "notes": "44th year: 5 million LEDs, Wild Lights show on Swan Lake, puppet shows. Lights from 4pm. Closed Nov 26, Dec 24 and Dec 25. Included with zoo admission."
-    },
-    {
-      "id": "hunger-games-sunrise-reaping-2026-11-20",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start": "2026-11-20T00:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Wide theatrical + IMAX",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "sci-fi",
-      "url": "https://www.fandango.com/"
     },
     {
       "id": "lincoln-park-zoolights-2026",
@@ -326,50 +315,6 @@
       "notes": "Free self-guided walk with ~42,000 lights (candy-cane tunnel, lighted bridge); lit dusk to dawn."
     },
     {
-      "id": "book-sanderson-fires-of-december-2026-12-08",
-      "title": "The Fires of December (Brandon Sanderson)",
-      "start": "2026-12-08T00:00:00-05:00",
-      "venue": "Tor Books / Release",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://torpublishinggroup.com/the-fires-of-december/?format=hardback&isbn=9781250462657",
-      "notes": "Confirmed Tor hardcover Dec 8 2026 (ISBN 9781250462657). The ebook and the Michael Kramer audiobook have been out since Oct 6."
-    },
-    {
-      "id": "butler-mandalorian-grogu-free-screening-2026-12-08",
-      "title": "Free screening: Star Wars: The Mandalorian and Grogu",
-      "start": "2026-12-08T19:00:00-05:00",
-      "venue": "Schrott Center for the Arts, Butler University",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 35,
-      "category": "sci-fi",
-      "url": "https://www.butlerartspresents.org/performances/the-mandalorian-and-grogu/",
-      "notes": "Free, no tickets needed. Doors 6pm with Star Wars character meet-and-greets, airbrush tattoos and balloon twisting."
-    },
-    {
-      "id": "blueshift-big-band-video-game-night-2026-12-09",
-      "title": "Blueshift Big Band: Video Game Night (big-band retro VGM)",
-      "start": "2026-12-09T19:00:00-06:00",
-      "venue": "Robert's Westside, 7321 Madison St",
-      "city": "Forest Park, IL",
-      "distanceMiles": 200,
-      "category": "concert",
-      "url": "https://www.robertswestside.com/shows/the-blueshift-big-band-robert-s-westside-video-game-night-december-09-2026-779453/",
-      "notes": "Chicago's retro video-game-music big band (Joystick Jazz on iam8bit). Doors 6:30pm; $10–15; 21+ or under 21 with guardian."
-    },
-    {
-      "id": "project-hail-mary-rerelease-2026-12-11",
-      "title": "Project Hail Mary (theatrical re-release)",
-      "start": "2026-12-11T00:00:00-05:00",
-      "venue": "Area theaters",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "sci-fi",
-      "url": "https://www.boxofficemojo.com/calendar/2026-12-01/",
-      "notes": "Wide re-release per Box Office Mojo schedule; check local showtimes."
-    },
-    {
       "id": "anime-skate-united-skates-indy-2026-12-11",
       "title": "Anime Skate (United Skates Indy)",
       "start": "2026-12-11T18:00:00-05:00",
@@ -461,6 +406,17 @@
       "category": "book",
       "url": "https://www.parkerlyonsbooks.com/news/offworld-social-club-grand-junction-brewery-12132026",
       "notes": "Inaugural meetup of independent speculative-fiction authors and readers; signed copies. Free admission."
+    },
+    {
+      "id": "pinvault-rude-dude-2026-12-13",
+      "title": "PinVault Rude Dude Monthly (IFPA pinball)",
+      "start": "2026-12-13T13:00:00-05:00",
+      "venue": "PinVault, 1043 Virginia Ave",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "retro-games",
+      "url": "https://www.ifpapinball.com/tournaments/view.php?t=123489",
+      "notes": "IFPA-ranked group matchplay on the meanest tables; $10 entry, freeplay games, doors 12:45pm."
     },
     {
       "id": "crunchyroll-anime-nights-sneak-peek-2026-12-14",
@@ -578,6 +534,17 @@
       "notes": "NEW. All skill levels welcome, prizes."
     },
     {
+      "id": "silverball-shodown-tappers-2026-12-20",
+      "title": "Silverball ShoDown Pinball Tournament",
+      "start": "2026-12-20T15:30:00-05:00",
+      "venue": "Tappers Arcade Bar, 501 Virginia Ave",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "retro-games",
+      "url": "https://suumer.com/e/tappers-third-sunday-tournament-2026-2026-12-20",
+      "notes": "IFPA-sanctioned third-Sunday tournament. Adults only."
+    },
+    {
       "id": "jingle-bell-rockin-strand-2026-12-20",
       "title": "Jingle Bell Rockin' Tribute",
       "start": "2026-12-20T18:00:00-05:00",
@@ -677,6 +644,18 @@
       "category": "convention",
       "url": "https://www.actionpackedexpo.com/columbus-oh",
       "notes": "Toy, trading card and collectibles show with pro-wrestling guests."
+    },
+    {
+      "id": "pop-up-con-louisville-2027-01",
+      "title": "Pop-Up Con (Amazing Art Expo)",
+      "start": "2027-01-15T17:00:00-05:00",
+      "end": "2027-01-17T18:00:00-05:00",
+      "venue": "Crowne Plaza Louisville",
+      "city": "Louisville, KY",
+      "distanceMiles": 85,
+      "category": "anime",
+      "url": "https://stayhappening.com/e/pop-up-con-free-louisville-event-E2IT0744DYA",
+      "notes": "Free-admission anime/comics art expo with cosplay contest Sat & Sun."
     },
     {
       "id": "adamcon-2027",
