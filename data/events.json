@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:30:00-05:00",
+  "updatedAt": "2026-12-14T08:30:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -99,18 +99,6 @@
       "notes": "44th year: 5 million LEDs, Wild Lights show on Swan Lake, puppet shows. Lights from 4pm. Closed Nov 26, Dec 24 and Dec 25. Included with zoo admission."
     },
     {
-      "id": "lincoln-park-zoolights-2026",
-      "title": "ZooLights (Lincoln Park Zoo)",
-      "start": "2026-11-20T16:30:00-06:00",
-      "end": "2027-01-03T21:00:00-06:00",
-      "venue": "Lincoln Park Zoo",
-      "city": "Chicago, IL",
-      "distanceMiles": 200,
-      "category": "museum",
-      "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
-      "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
-    },
-    {
       "id": "columbus-zoo-wildlights-2026",
       "title": "Wildlights (Columbus Zoo and Aquarium, 38th year)",
       "start": "2026-11-20T17:00:00-05:00",
@@ -133,6 +121,18 @@
       "category": "museum",
       "url": "https://indyschild.com/events/winterlights/",
       "notes": "Walk-through holiday light show, 5–10pm nightly; tickets from $25, ages 5 and under free. Includes the decorated Lilly House."
+    },
+    {
+      "id": "lincoln-park-zoolights-2026",
+      "title": "ZooLights (Lincoln Park Zoo)",
+      "start": "2026-11-20T16:30:00-06:00",
+      "end": "2027-01-03T21:00:00-06:00",
+      "venue": "Lincoln Park Zoo",
+      "city": "Chicago, IL",
+      "distanceMiles": 200,
+      "category": "museum",
+      "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
+      "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
     },
     {
       "id": "childrens-museum-winterfaire-2026",
@@ -255,18 +255,6 @@
       "notes": "Drive-through decorated campground lights Fri/Sat/Sun 6–9pm; $10 per vehicle."
     },
     {
-      "id": "versailles-santas-lighted-forest-2026",
-      "title": "Santa's Lighted Forest (drive-thru lights, Versailles State Park)",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-12T21:00:00-05:00",
-      "venue": "Versailles State Park",
-      "city": "Versailles, IN",
-      "distanceMiles": 40,
-      "category": "park",
-      "url": "https://events.in.gov/event/santas-lighted-forest-8368",
-      "notes": "NEW. Four nights only: Dec 4, 5, 11 and 12. Drive-thru lighted campground, then lighted forest walk to Santa's Lodge with crafts and food trucks. Times not yet posted."
-    },
-    {
       "id": "light-in-the-forest-cincy-nature-2026",
       "title": "Light in the Forest (Cincinnati Nature Center, Rowe Woods)",
       "start": "2026-12-04T17:30:00-05:00",
@@ -277,18 +265,6 @@
       "category": "park",
       "url": "https://www.cincynature.org/light-in-the-forest",
       "notes": "1-mile illuminated woodland trail on select dates; opening weekend Dec 4–6 with nightly 6pm tree lighting. Timed tickets required (adults $20 nonmember). 21+ Glow Wild night Jan 2."
-    },
-    {
-      "id": "lieber-winter-lights-2026",
-      "title": "Lieber Winter Lights (Cagles Mill Lake)",
-      "start": "2026-12-04T18:00:00-05:00",
-      "end": "2026-12-13T21:00:00-05:00",
-      "venue": "Lieber State Recreation Area campground",
-      "city": "Cloverdale, IN",
-      "distanceMiles": 70,
-      "category": "park",
-      "url": "https://events.in.gov/event/lieber-winter-lights-lieber-state-recreation-area",
-      "notes": "Drive-through campground light display Dec 4–6 and 11–13, 6–9pm; free (donations welcome), no gate fee."
     },
     {
       "id": "iso-yuletide-celebration-2026",
@@ -313,110 +289,6 @@
       "category": "park",
       "url": "https://www.festivalcountryindiana.com/lighted-trail",
       "notes": "Free self-guided walk with ~42,000 lights (candy-cane tunnel, lighted bridge); lit dusk to dawn."
-    },
-    {
-      "id": "anime-skate-united-skates-indy-2026-12-11",
-      "title": "Anime Skate (United Skates Indy)",
-      "start": "2026-12-11T18:00:00-05:00",
-      "end": "2026-12-11T22:00:00-05:00",
-      "venue": "United Skates, 175 Southern Plaza Dr",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 25,
-      "category": "anime",
-      "url": "https://happeningnext.com/event/anime-skate-eid3a0eadgluc",
-      "notes": "Anime-themed skate night: cosplay ($2 off), anime trivia, neon lights, Pikachu/Hello Kitty visits. $12 admission, $6 skate rental. Listing via aggregator — confirm with venue."
-    },
-    {
-      "id": "winter-bash-wood-river-2026-12-12",
-      "title": "Winter Bash 2026 (Stern Pro Circuit pinball)",
-      "start": "2026-12-12T00:00:00-06:00",
-      "end": "2026-12-13T23:59:00-06:00",
-      "venue": "Wood River, IL",
-      "city": "Wood River, IL",
-      "distanceMiles": 235,
-      "category": "retro-games",
-      "url": "https://fluttercatch.com/tournaments",
-      "notes": "Stern Pro Circuit pinball tournament near St. Louis."
-    },
-    {
-      "id": "stern-army-fort-wayne-wizards-world-2026-12-12",
-      "title": "Stern Army Fort Wayne Pinball Wizard's World Championship",
-      "start": "2026-12-12T14:00:00-05:00",
-      "venue": "Wizards World, 14601 Lima Rd",
-      "city": "Fort Wayne, IN",
-      "distanceMiles": 125,
-      "category": "retro-games",
-      "url": "https://www.ifpapinball.com/tournaments/view.php?t=105536",
-      "notes": "IFPA-sanctioned 4-strike knockout qualifying then match-play finals, 2pm; coin drop plus $1 IFPA fee."
-    },
-    {
-      "id": "woomblies-strand-2026-12-12",
-      "title": "The Woomblies Rock Orchestra",
-      "start": "2026-12-12T20:00:00-05:00",
-      "venue": "Strand Theatre, 215 S Harrison St",
-      "city": "Shelbyville, IN",
-      "distanceMiles": 0,
-      "category": "concert",
-      "url": "https://www.strandshelby.org/upcomingevents",
-      "notes": "Nine-piece band with a string section playing rock and Motown. $25 / premium $35."
-    },
-    {
-      "id": "glotaku-monsterz-indy-2026-12-12",
-      "title": "Glotaku Presents: Neko Night (cosplay rave)",
-      "start": "2026-12-12T22:00:00-05:00",
-      "venue": "Monsterz Inc., 7 Johnson Ave",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 27,
-      "category": "anime",
-      "url": "https://app.discotech.me/events/38327192-glotaku-presents-neko-night-at-monsterz-inc",
-      "notes": "Final Glotaku of 2026, cat/neko theme: anime cosplay dance night, 10pm–3am, 21+."
-    },
-    {
-      "id": "collectors-palooza-indy-2026-12-13",
-      "title": "Collectors Palooza (Pokémon / One Piece / Lorcana card show)",
-      "start": "2026-12-13T09:00:00-05:00",
-      "end": "2026-12-13T17:00:00-05:00",
-      "venue": "Indiana State Fairgrounds & Event Center",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 33,
-      "category": "convention",
-      "url": "https://www.slabday.com/shows/collectors-palooza-indianapolis-in/2026-12-13",
-      "notes": "NEW. 200+ tables of trading cards, plushies and merch, free face painting, Pokémon giveaways. Next dates Jan 10 and Feb 7."
-    },
-    {
-      "id": "tcg-kon-louisville-2026-12-13",
-      "title": "TCG-Kon Louisville (trading card convention)",
-      "start": "2026-12-13T10:00:00-05:00",
-      "end": "2026-12-13T17:00:00-05:00",
-      "venue": "Triple Crown Pavilion, 1780 Plantside Dr",
-      "city": "Louisville, KY",
-      "distanceMiles": 85,
-      "category": "convention",
-      "url": "https://tcgkon.com/louisville/",
-      "notes": "Pokémon, One Piece, MTG, Yu-Gi-Oh!, Lorcana vendors, artist alley, open gaming; guest Ethan Gallardo. GA $20 (kid 11 & under free with paid adult)."
-    },
-    {
-      "id": "offworld-social-club-westfield-2026-12-13",
-      "title": "Offworld Social Club (indie sci-fi/fantasy author signing)",
-      "start": "2026-12-13T12:00:00-05:00",
-      "end": "2026-12-13T16:00:00-05:00",
-      "venue": "Grand Junction Brewing Company",
-      "city": "Westfield, IN",
-      "distanceMiles": 50,
-      "category": "book",
-      "url": "https://www.parkerlyonsbooks.com/news/offworld-social-club-grand-junction-brewery-12132026",
-      "notes": "Inaugural meetup of independent speculative-fiction authors and readers; signed copies. Free admission."
-    },
-    {
-      "id": "pinvault-rude-dude-2026-12-13",
-      "title": "PinVault Rude Dude Monthly (IFPA pinball)",
-      "start": "2026-12-13T13:00:00-05:00",
-      "venue": "PinVault, 1043 Virginia Ave",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "retro-games",
-      "url": "https://www.ifpapinball.com/tournaments/view.php?t=123489",
-      "notes": "IFPA-ranked group matchplay on the meanest tables; $10 entry, freeplay games, doors 12:45pm."
     },
     {
       "id": "crunchyroll-anime-nights-sneak-peek-2026-12-14",
@@ -729,18 +601,6 @@
       "notes": "Board-game play-and-win con, 400-person cap; badge $115."
     },
     {
-      "id": "tcg-kon-frankfort-2027-01-23",
-      "title": "TCG-Kon Mega Card Convention – Frankfort",
-      "start": "2027-01-23T10:00:00-05:00",
-      "end": "2027-01-23T17:00:00-05:00",
-      "venue": "Capital Plaza Hotel",
-      "city": "Frankfort, KY",
-      "distanceMiles": 140,
-      "category": "convention",
-      "url": "https://www.eventbrite.com/e/tcg-kon-mega-card-convention-frankfort-kentucky-tickets-1988042720293",
-      "notes": "One-day trading-card show (Our Cons, the PokeKon organizer). Sat 10am–5pm."
-    },
-    {
       "id": "gamers-empowering-gamers-2027",
       "title": "Gamers Empowering Gamers (GEG) 2027",
       "start": "2027-01-23T10:00:00-05:00",
@@ -836,6 +696,29 @@
       "notes": "One-day anime fest (Our Cons). Sat 10am–5pm."
     },
     {
+      "id": "isles-emberdark-paperback-2027-02-02",
+      "title": "Isles of the Emberdark paperback (Brandon Sanderson)",
+      "start": "2027-02-02T00:00:00-05:00",
+      "venue": "Release (Tor)",
+      "city": "Shelbyville, IN",
+      "distanceMiles": 0,
+      "category": "book",
+      "url": "https://www.amazon.com/Isles-Emberdark-Cosmere-Secret-Projects/dp/1250415403",
+      "notes": "Paperback of the standalone Cosmere novel (hardcover came out Feb 3, 2026). US retailer listing says Feb 2; UK paperback Feb 4, 2027."
+    },
+    {
+      "id": "popicon-south-bend-2027",
+      "title": "PopiCon! 2027",
+      "start": "2027-02-06T10:00:00-05:00",
+      "end": "2027-02-07T18:00:00-05:00",
+      "venue": "Century Center",
+      "city": "South Bend, IN",
+      "distanceMiles": 175,
+      "category": "anime",
+      "url": "https://fancons.com/events/schedule.php?loc=usIN",
+      "notes": "Anime and pop-culture convention."
+    },
+    {
       "id": "nashville-anime-fest-2027-02-06",
       "title": "Nashville Anime-Fest",
       "start": "2027-02-06T10:00:00-06:00",
@@ -928,6 +811,18 @@
       "category": "convention",
       "url": "https://magic.gg/news/magiccon-detroit-2027-dive-into-the-gathering",
       "notes": "First MagicCon of 2027 (Wizards of the Coast), Magic: The Gathering."
+    },
+    {
+      "id": "cincycon-2027",
+      "title": "CincyCon 2027 (tabletop gaming)",
+      "start": "2027-02-26T09:00:00-05:00",
+      "end": "2027-02-28T18:00:00-05:00",
+      "venue": "Butler County Fairgrounds",
+      "city": "Hamilton, OH",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://www.cincycon.org/",
+      "notes": "Board game and RPG convention. Pre-registration opens Feb 7; pre-registrants get a free 2027 CincyCon mini."
     },
     {
       "id": "orakcon-2027-02-27",
@@ -1116,6 +1011,18 @@
       "category": "convention",
       "url": "https://tabletop.events/conventions/chaosium-con-us-2027",
       "notes": "Official Chaosium RPG convention. Apr 8–11 2027."
+    },
+    {
+      "id": "jaycon-portland-2027",
+      "title": "JayCon 2027",
+      "start": "2027-04-09T09:00:00-04:00",
+      "end": "2027-04-11T17:00:00-04:00",
+      "venue": "Wheel & Spoke Event Center, 555 S Bridge St",
+      "city": "Portland, IN",
+      "distanceMiles": 95,
+      "category": "convention",
+      "url": "https://visitjaycounty.com/event/jaycon/",
+      "notes": "Free gaming convention: gaming, vendors, cosplay. 9am–5pm."
     },
     {
       "id": "ifpa-womens-championship-2027-04",
@@ -1448,6 +1355,18 @@
       "category": "retro-games",
       "url": "https://www.mrgexpo.com/",
       "notes": "Two-day show Aug 28–29 2027. Sat 10am–6pm (VIP 9:30); Sun 10am–4pm."
+    },
+    {
+      "id": "torg-gaming-expo-2027",
+      "title": "TORG — The Ohio Retro Gamer Gaming Expo 2027",
+      "start": "2027-08-28T10:00:00-04:00",
+      "end": "2027-08-29T17:00:00-04:00",
+      "venue": "Ohio State Fairgrounds, Bricker Building",
+      "city": "Columbus, OH",
+      "distanceMiles": 175,
+      "category": "retro-games",
+      "url": "https://www.gamingnexus.com/News/73540/The-Ohio-Retro-Gamer-Gaming-Expo-gets-2027-date2C-returns-to-the-roots/",
+      "notes": "Big retro game expo: vendors, arcade and indie devs. 2026 drew record attendance."
     },
     {
       "id": "grandcon-2027",
