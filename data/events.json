@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:30:00-05:00",
+  "updatedAt": "2026-12-18T08:00:00-05:00",
   "location": "Shelbyville, IN",
   "events": [
     {
@@ -99,6 +99,18 @@
       "notes": "44th year: 5 million LEDs, Wild Lights show on Swan Lake, puppet shows. Lights from 4pm. Closed Nov 26, Dec 24 and Dec 25. Included with zoo admission."
     },
     {
+      "id": "lincoln-park-zoolights-2026",
+      "title": "ZooLights (Lincoln Park Zoo)",
+      "start": "2026-11-20T16:30:00-06:00",
+      "end": "2027-01-03T21:00:00-06:00",
+      "venue": "Lincoln Park Zoo",
+      "city": "Chicago, IL",
+      "distanceMiles": 200,
+      "category": "museum",
+      "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
+      "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
+    },
+    {
       "id": "columbus-zoo-wildlights-2026",
       "title": "Wildlights (Columbus Zoo and Aquarium, 38th year)",
       "start": "2026-11-20T17:00:00-05:00",
@@ -121,18 +133,6 @@
       "category": "museum",
       "url": "https://indyschild.com/events/winterlights/",
       "notes": "Walk-through holiday light show, 5–10pm nightly; tickets from $25, ages 5 and under free. Includes the decorated Lilly House."
-    },
-    {
-      "id": "lincoln-park-zoolights-2026",
-      "title": "ZooLights (Lincoln Park Zoo)",
-      "start": "2026-11-20T16:30:00-06:00",
-      "end": "2027-01-03T21:00:00-06:00",
-      "venue": "Lincoln Park Zoo",
-      "city": "Chicago, IL",
-      "distanceMiles": 200,
-      "category": "museum",
-      "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
-      "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
     },
     {
       "id": "childrens-museum-winterfaire-2026",
@@ -289,40 +289,6 @@
       "category": "park",
       "url": "https://www.festivalcountryindiana.com/lighted-trail",
       "notes": "Free self-guided walk with ~42,000 lights (candy-cane tunnel, lighted bridge); lit dusk to dawn."
-    },
-    {
-      "id": "crunchyroll-anime-nights-sneak-peek-2026-12-14",
-      "title": "Crunchyroll Anime Nights: Sneak Peek (December '26)",
-      "start": "2026-12-14T19:00:00-05:00",
-      "venue": "AMC theaters (Indy area)",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 30,
-      "category": "anime",
-      "url": "https://themoviewatch.com/releases/crunchyroll-anime-nights-sneak-peek-december-26-2026",
-      "notes": "NEW. One-night screening of never-before-seen episodes of January 2027 anime before they debut. AMC tickets on sale now, 7pm."
-    },
-    {
-      "id": "book-turtleme-tbate-comic-12-2026-12-15",
-      "title": "TBATE Comic Vol. 12 (Yen Press)",
-      "start": "2026-12-15T00:00:00-05:00",
-      "venue": "Yen Press",
-      "city": "Online",
-      "distanceMiles": 0,
-      "category": "book",
-      "url": "https://yenpress.com/titles/9798855413489-the-beginning-after-the-end-vol-12-comic",
-      "notes": "Confirmed Yen Press comic Vol. 12, Dec 15, 2026 (US). Novel Apotheosis already out May 19. Heads-up: the TBATE webcomic goes on hiatus after Ch. 259 (Oct 29) because Tapas is shutting down. TurtleMe has no return plan yet; Yen Press volumes are unaffected so far."
-    },
-    {
-      "id": "wildfyre-pinball-tournament-2026-12-17",
-      "title": "Pinball Tournament at WildFyre Tap (third Thursday)",
-      "start": "2026-12-17T19:00:00-05:00",
-      "end": "2026-12-17T21:00:00-05:00",
-      "venue": "WildFyre Tap, 1106 Prospect St (Fountain Square)",
-      "city": "Indianapolis, IN",
-      "distanceMiles": 28,
-      "category": "retro-games",
-      "url": "https://www.eventhound.com/p/pinball-tournament/6abb4d1a073057cc9161425b",
-      "notes": "Monthly match-play tournament; sign-up 6pm, play 7pm; all ages; $1 buy-in. Community listing — confirm with venue."
     },
     {
       "id": "avengers-doomsday-2026-12-18",
@@ -483,6 +449,30 @@
       "notes": "Doors 2pm, starts 3pm. Dungeon synth music, dice and hot chocolate; CONington runs two games. All ages, ticketed."
     },
     {
+      "id": "indiana-state-parks-first-day-hikes-2027-01-01",
+      "title": "Indiana State Parks First Day Hikes 2027",
+      "start": "2027-01-01T09:00:00-05:00",
+      "end": "2027-01-01T16:00:00-05:00",
+      "venue": "Indiana State Parks (Brown County, Versailles, Spring Mill, McCormick's Creek & more)",
+      "city": "Nashville, IN (and statewide)",
+      "distanceMiles": 45,
+      "category": "park",
+      "url": "https://events.in.gov/dnr/calendar/month/2027/1/1",
+      "notes": "Annual guided New Year's Day hikes across Indiana State Parks — closest options include Brown County (~45 mi) and Versailles (~45 mi), plus Spring Mill, McCormick's Creek, Shades, Turkey Run, and Falls of the Ohio."
+    },
+    {
+      "id": "cso-pops-hook-in-concert-2027-01-02",
+      "title": "Cincinnati Symphony Pops: HOOK in Concert",
+      "start": "2027-01-02T19:30:00-05:00",
+      "end": "2027-01-03T16:30:00-05:00",
+      "venue": "Music Hall",
+      "city": "Cincinnati, OH",
+      "distanceMiles": 85,
+      "category": "concert",
+      "url": "https://www.cincinnatisymphony.org/tickets-and-events/buy-tickets/pops/2627-pops-season/hook-in-concert/",
+      "notes": "Steven Spielberg's 1991 fantasy classic screened in full while the Cincinnati Pops performs John Williams' iconic score live to picture (Sat 7:30 PM, Sun 2 PM)."
+    },
+    {
       "id": "book-de-sherman-fractured-tower-3-2027-01-07",
       "title": "The Fractured Tower 3 (D.E. Sherman)",
       "start": "2027-01-07T00:00:00-05:00",
@@ -504,6 +494,18 @@
       "category": "anime",
       "url": "https://animezapcon.com/",
       "notes": "Illinois' biggest winter anime con: 1,000+ fans, 50+ events, dealers, artists, viewing rooms."
+    },
+    {
+      "id": "cincy-zoo-after-glow-2027-01-08",
+      "title": "After Glow: Adults-Only Night at the Zoo",
+      "start": "2027-01-08T17:00:00-05:00",
+      "end": "2027-01-08T22:00:00-05:00",
+      "venue": "Cincinnati Zoo & Botanical Garden",
+      "city": "Cincinnati, OH",
+      "distanceMiles": 85,
+      "category": "museum",
+      "url": "https://cincinnatizoo.org/events/after-glow/",
+      "notes": "One last post-holiday evening of the Cincinnati Zoo's illuminated lights display for adults (18+), with select animal habitats open and specialty drinks."
     },
     {
       "id": "action-packed-expo-columbus-2027-01",
@@ -542,6 +544,18 @@
       "notes": "RPGs, board games, CCGs, miniatures and video games; runs Fri 6pm through Mon 6pm."
     },
     {
+      "id": "chpl-cozy-night-in-meg-shaffer-2027-01-15",
+      "title": "A Cozy Night In: Meg Shaffer & Valerie Burns Author Event",
+      "start": "2027-01-15T18:30:00-05:00",
+      "end": "2027-01-15T21:00:00-05:00",
+      "venue": "CHPL Downtown Main Library",
+      "city": "Cincinnati, OH",
+      "distanceMiles": 85,
+      "category": "book",
+      "url": "https://supportchpl.org/events/cozy-2027/",
+      "notes": "Ticketed after-hours library conversation and book signing with fantasy author Meg Shaffer (The Wishing Game, The Book Witch) and mystery author Valerie Burns."
+    },
+    {
       "id": "madoka-walpurgisnacht-rising-2027-01-16",
       "title": "Madoka Magica the Movie: Walpurgisnacht Rising",
       "start": "2027-01-16T00:00:00-05:00",
@@ -578,6 +592,18 @@
       "notes": "Official site confirms new date Sat Jan 16, 2027 (was soft after Oct 3 postpone)."
     },
     {
+      "id": "ifpa-indiana-state-pinball-2027-01-16",
+      "title": "IFPA Indiana State Pinball Championship 2027",
+      "start": "2027-01-16T13:00:00-05:00",
+      "end": "2027-01-16T21:00:00-05:00",
+      "venue": "Main Street Amusements",
+      "city": "Lafayette, IN",
+      "distanceMiles": 95,
+      "category": "retro-games",
+      "url": "https://www.kineticist.com/events/ifpa-indiana-state-pinball-championship/2027",
+      "notes": "Indiana's annual IFPA state championship featuring the top 24 ranked Indiana pinball players in a single-elimination bracket."
+    },
+    {
       "id": "book-dinniman-dcc-comic-1-2027-01-20",
       "title": "Dungeon Crawler Carl #1 (Vault Comics ongoing comic) — Matt Dinniman",
       "start": "2027-01-20T00:00:00-05:00",
@@ -587,6 +613,17 @@
       "category": "book",
       "url": "https://blog.vaultcomics.com/vault-comics-and-matt-dinniman-announce-dungeon-crawler-carl-ongoing-comic-book-series/",
       "notes": "Confirmed: 48-page debut collecting Webtoon episodes 1–2, $3.99, in comic shops Jan 20, 2027; monthly after. DCC Book 9 (The Beautiful Place) still has no date."
+    },
+    {
+      "id": "tamala-2030-theatrical-2027-01-22",
+      "title": "Tamala 2030: A Punk Cat in Dark (U.S. Theatrical Release)",
+      "start": "2027-01-22T00:00:00-05:00",
+      "venue": "Select U.S. Theaters",
+      "city": "Indianapolis, IN",
+      "distanceMiles": 30,
+      "category": "anime",
+      "url": "https://www.animenewsnetwork.com/news/2026-09-16/tamala-2030-sequel-anime-film-trailer-unveils-january-22-debut-in-u.s-and-japan/.241876",
+      "notes": "Cyber-noir sci-fi anime sequel to Tamala 2010: A Punk Cat in Space from t.o.L., distributed in North America by Deaf Crocodile and Cartuna (limited theatrical locations TBA)."
     },
     {
       "id": "geekway-mini-2027-01",
@@ -614,15 +651,15 @@
     },
     {
       "id": "pokekon-hebron-2027-01-24",
-      "title": "PokeKon Fest Hebron (Cincinnati Airport)",
+      "title": "PokeKon-Fest Cincinnati / Hamilton",
       "start": "2027-01-24T10:00:00-05:00",
       "end": "2027-01-24T17:00:00-05:00",
-      "venue": "Marriott Cincinnati Airport, 2395 Progress Dr",
-      "city": "Hebron, KY",
-      "distanceMiles": 100,
+      "venue": "Champion Mill Conference Center, 600 N B St",
+      "city": "Hamilton, OH",
+      "distanceMiles": 85,
       "category": "convention",
-      "url": "https://www.eventbrite.com/e/pokekon-fest-all-pokemon-show-hebron-kentucky-tickets-1988468994290",
-      "notes": "All-Pokémon show (Our Cons). Sun 10am–5pm; ~$20, kids under 11 free. Closest PokeKon of the winter."
+      "url": "https://pokekon.com/cincinnati/",
+      "notes": "Pokémon & anime-culture show (10 AM–5 PM EST) featuring voice actor Lee Quick; relocated from Hebron Airport Marriott to Champion Mill Conference Center in Hamilton."
     },
     {
       "id": "capricon-47-2027",
@@ -1391,6 +1428,17 @@
       "category": "convention",
       "url": "https://www.cincyexpos.com/see-you-in-2027-1",
       "notes": "Oct 1–3 2027, just past the Sep 2027 window. Confirmed on cincyexpos.com and Capture ticketing; hours TBD."
+    },
+    {
+      "id": "book-dinniman-dcc-crocodile-vol1-2027-10-05",
+      "title": "Dungeon Crawler Carl: Crocodile, Vol. 1 (Graphic Novel) — Matt Dinniman",
+      "start": "2027-10-05T00:00:00-05:00",
+      "venue": "Vault Comics / Simon & Schuster",
+      "city": "Online",
+      "distanceMiles": 0,
+      "category": "book",
+      "url": "https://www.simonandschuster.com/books/Dungeon-Crawler-Carl-Crocodile-Vol-1/Matt-Dinniman/9781638494829",
+      "notes": "Confirmed publisher release date (Oct 5, 2027) for the official in-canon Dungeon Crawler Carl graphic novel side-story trade paperback."
     },
     {
       "id": "conington-2027",
