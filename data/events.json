@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:00:00-05:00",
+ "updatedAt": "2026-12-25T08:00:00-05:00",
  "location": "Shelbyville, IN",
  "events": [
   {
@@ -99,18 +99,6 @@
    "notes": "44th year: 5 million LEDs, Wild Lights show on Swan Lake, puppet shows. Lights from 4pm. Closed Nov 26, Dec 24 and Dec 25. Included with zoo admission."
   },
   {
-   "id": "lincoln-park-zoolights-2026",
-   "title": "ZooLights (Lincoln Park Zoo)",
-   "start": "2026-11-20T16:30:00-06:00",
-   "end": "2027-01-03T21:00:00-06:00",
-   "venue": "Lincoln Park Zoo",
-   "city": "Chicago, IL",
-   "distanceMiles": 200,
-   "category": "museum",
-   "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
-   "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
-  },
-  {
    "id": "columbus-zoo-wildlights-2026",
    "title": "Wildlights (Columbus Zoo and Aquarium, 38th year)",
    "start": "2026-11-20T17:00:00-05:00",
@@ -135,6 +123,18 @@
    "notes": "Walk-through holiday light show, 5–10pm nightly; tickets from $25, ages 5 and under free. Includes the decorated Lilly House."
   },
   {
+   "id": "lincoln-park-zoolights-2026",
+   "title": "ZooLights (Lincoln Park Zoo)",
+   "start": "2026-11-20T16:30:00-06:00",
+   "end": "2027-01-03T21:00:00-06:00",
+   "venue": "Lincoln Park Zoo",
+   "city": "Chicago, IL",
+   "distanceMiles": 200,
+   "category": "museum",
+   "url": "https://www.lpzoo.org/pressroom/zoolights-2/",
+   "notes": "Free holiday lights 4:30–9pm; closed Tuesdays (except Dec 22 & 29), Thanksgiving, Christmas Eve and Christmas Day."
+  },
+  {
    "id": "childrens-museum-winterfaire-2026",
    "title": "WinterFaire (Children's Museum of Indianapolis)",
    "start": "2026-11-21T10:00:00-05:00",
@@ -157,18 +157,6 @@
    "category": "museum",
    "url": "https://eiteljorg.org/news-release-jingle-rails-returns-nov-21-with-a-new-layout-and-holiday-events/",
    "notes": "17th year, new layout: eight G-scale trains on ~1,200 ft of track through mini Indy landmarks and Western scenes. Included with admission ($20 adult); December weekends open till 7pm."
-  },
-  {
-   "id": "carmel-christkindlmarkt-2026",
-   "title": "Carmel Christkindlmarkt",
-   "start": "2026-11-21T11:30:00-05:00",
-   "end": "2026-12-24T15:00:00-05:00",
-   "venue": "Carter Green, Carmel Arts & Design District",
-   "city": "Carmel, IN",
-   "distanceMiles": 45,
-   "category": "fair",
-   "url": "https://www.carmelchristkindlmarkt.com/hours",
-   "notes": "German-style holiday market. Opening ceremony Sat Nov 21 at 11:30am; runs through Dec 24."
   },
   {
    "id": "brookfield-zoo-holiday-magic-2026",
@@ -243,18 +231,6 @@
    "notes": "1-mile illuminated woodland trail on select dates; opening weekend Dec 4–6 with nightly 6pm tree lighting. Timed tickets required (adults $20 nonmember). 21+ Glow Wild night Jan 2."
   },
   {
-   "id": "iso-yuletide-celebration-2026",
-   "title": "AES Indiana Yuletide Celebration (ISO, 40th anniversary)",
-   "start": "2026-12-04T19:30:00-05:00",
-   "end": "2026-12-23T22:00:00-05:00",
-   "venue": "Hilbert Circle Theatre",
-   "city": "Indianapolis, IN",
-   "distanceMiles": 30,
-   "category": "concert",
-   "url": "https://www.axios.com/local/indianapolis/2026/12/04/your-weekend-plans-yuletide-celebration-krampusnacht-and-more",
-   "notes": "Indianapolis Symphony holiday spectacular with Jack Everly; runs through Dec 23. Opening weekend Fri 7:30pm, Sat 2 & 7pm, Sun 2 & 6:30pm. Tickets from $46."
-  },
-  {
    "id": "greenwood-lighted-trail-2026",
    "title": "The Lighted Trail (Greenwood Amphitheater)",
    "start": "2026-12-06T17:30:00-05:00",
@@ -265,28 +241,6 @@
    "category": "park",
    "url": "https://www.festivalcountryindiana.com/lighted-trail",
    "notes": "Free self-guided walk with ~42,000 lights (candy-cane tunnel, lighted bridge); lit dusk to dawn."
-  },
-  {
-   "id": "book-xkarnation-demonic-tree-8-audible-2026-12-22",
-   "title": "Reborn as a Demonic Tree 8 (Audible) — XKarnation",
-   "start": "2026-12-22T00:00:00-05:00",
-   "venue": "Audible",
-   "city": "Online",
-   "distanceMiles": 0,
-   "category": "book",
-   "url": "https://www.audible.com/series/Reborn-as-a-Demonic-Tree-Audiobooks/B0CQQZ779J",
-   "notes": "Audible Dec 22 2026 confirmed. Ebook already released (Aethon/Amazon ~Mar 2026)."
-  },
-  {
-   "id": "full-tilt-arcade-4-strike-2026-12-23",
-   "title": "Full Tilt Arcade 4-Strike Pinball Tournament",
-   "start": "2026-12-23T18:00:00-06:00",
-   "venue": "Full Tilt Arcade & Pinball, 701 N Fail Rd",
-   "city": "La Porte, IN",
-   "distanceMiles": 170,
-   "category": "retro-games",
-   "url": "https://www.ifpapinball.com/tournaments/view.php?t=106187",
-   "notes": "IFPA-ranked strike knockout, 6pm Central, 48-player limit, day-of registration."
   },
   {
    "id": "jumanji-open-world-2026-12-25",
@@ -357,6 +311,18 @@
    "notes": "Kindle pre-order, $5.99. Amazon says 'This title will be released on January 7, 2027.' (LitRPG Tools aggreg..."
   },
   {
+   "id": "jurassic-quest-louisville-2027-01",
+   "title": "Jurassic Quest Louisville 2027",
+   "start": "2027-01-08T13:00:00-05:00",
+   "end": "2027-01-10T17:00:00-05:00",
+   "venue": "Kentucky Exposition Center",
+   "city": "Louisville, KY",
+   "distanceMiles": 95,
+   "category": "fair",
+   "url": "https://www.kentuckyliving.com/event/jurassic-quest-louisville-ky-2027",
+   "notes": "Traveling animatronic dinosaur exhibition with life-size dinos, fossil digs, and interactive exhibits."
+  },
+  {
    "id": "anime-zap-2027",
    "title": "Anime-ZAP! 2027",
    "start": "2027-01-08T13:00:00-06:00",
@@ -391,6 +357,18 @@
    "category": "convention",
    "url": "https://www.actionpackedexpo.com/columbus-oh",
    "notes": "Toy, trading card and collectibles show with pro-wrestling guests."
+  },
+  {
+   "id": "maurice-broaddus-whispering-shelf-2027-01-14",
+   "title": "Indiana Author Event: Maurice Broaddus",
+   "start": "2027-01-14T18:00:00-05:00",
+   "end": "2027-01-14T19:30:00-05:00",
+   "venue": "The Whispering Shelf",
+   "city": "Indianapolis, IN",
+   "distanceMiles": 30,
+   "category": "book",
+   "url": "https://www.eventbrite.com/e/indiana-author-event-maurice-broaddus-tickets-2005407429606",
+   "notes": "Conversation with Indiana Afrofuturist sci-fi/fantasy/horror author & Apex Magazine editor Maurice Broaddus discussing the anthology Black Horror: Canonical Voices from Then to Now."
   },
   {
    "id": "children-of-blood-and-bone-2027-01-15",
@@ -476,6 +454,18 @@
    "notes": "Official site confirms new date Sat Jan 16, 2027 (was soft after Oct 3 postpone)."
   },
   {
+   "id": "world-oddities-expo-cincinnati-2027-01",
+   "title": "World Oddities Expo — Cincinnati 2027",
+   "start": "2027-01-16T11:00:00-05:00",
+   "end": "2027-01-17T19:00:00-05:00",
+   "venue": "Sharonville Convention Center",
+   "city": "Cincinnati, OH",
+   "distanceMiles": 85,
+   "category": "convention",
+   "url": "https://worldodditiesexpo.com/cincinnati-oh/",
+   "notes": "Traveling macabre & oddities convention featuring artisan vendors, Lost Curio Marketplace, tattoo parlour, guest speakers, and live performances. VIP early access 10am."
+  },
+  {
    "id": "ifpa-indiana-state-pinball-2027-01-16",
    "title": "IFPA Indiana State Pinball Championship 2027",
    "start": "2027-01-16T13:00:00-05:00",
@@ -531,6 +521,18 @@
    "category": "convention",
    "url": "https://geekway.com/pages/geekway-mini",
    "notes": "Board-game play-and-win con, 400-person cap; badge $115."
+  },
+  {
+   "id": "dunham-paranormal-investigation-2027-01-22",
+   "title": "Dunham Public Investigation & Flashlight Tour",
+   "start": "2027-01-22T19:00:00-05:00",
+   "end": "2027-01-23T03:00:00-05:00",
+   "venue": "Arts Center at Dunham",
+   "city": "Cincinnati, OH",
+   "distanceMiles": 85,
+   "category": "haunted",
+   "url": "https://happeningnext.com/event/dunham-public-investigation-andamp-flashlight-tour-eid3a0effrwd7",
+   "notes": "Public paranormal investigation and flashlight tour hosted by Eerie Excursions at the historic former Dunham Tuberculosis Hospital complex."
   },
   {
    "id": "gamers-empowering-gamers-2027",
@@ -1109,6 +1111,18 @@
    "category": "convention",
    "url": "https://tabletop.events/conventions/lexicon-2027",
    "notes": "Tabletop / board / RPG con. Apr 30–May 2 2027."
+  },
+  {
+   "id": "iso-star-wars-return-of-the-jedi-2027-04-30",
+   "title": "Indianapolis Symphony Orchestra: Star Wars — Return of the Jedi in Concert",
+   "start": "2027-04-30T19:30:00-04:00",
+   "end": "2027-05-02T16:30:00-04:00",
+   "venue": "Hilbert Circle Theatre",
+   "city": "Indianapolis, IN",
+   "distanceMiles": 30,
+   "category": "concert",
+   "url": "https://www.axs.com/events/1520896/indianapolis-symphony-orchestra-star-wars-the-return-of-the-jedi-in-co-tickets",
+   "notes": "Full film screening with the Indianapolis Symphony Orchestra performing John Williams' score live (Apr 30–May 2, 2027; Sunday matinee at 2pm ET)."
   },
   {
    "id": "acen-2027",
